@@ -1,0 +1,34 @@
+{
+  "categories": [
+    {
+      "id": "food_tour",
+      "name_en": "Food Tour",
+      "name_pt": "Tour Gastronômico",
+      "name_es": "Tour Gastronómico",
+      "description_en": "Guided tours exploring local cuisine and food markets",
+      "description_pt": "Tours guiados explorando culinária local e mercados de alimentos",
+      "icon": "food_tour.svg",
+      "parent": "culinary"
+    },
+    {
+      "id": "cooking_class",
+      "name_en": "Cooking Class",
+      "name_pt": "Aula de Culinária",
+      "name_es": "Clase de Cocina",
+      "description_en": "Hands-on cooking classes teaching local and traditional recipes",
+      "description_pt": "Aulas de culinária práticas ensinando receitas locais e tradicionais",
+      "icon": "cooking_class.svg",
+      "parent": "culinary"
+    },
+    {
+      "id": "farm_to_table",
+      "name_en": "Farm to Table",
+      "name_pt": "Da Fazenda à Mesa",
+      "name_es": "De la Granja a la Mesa",
+      "description_en": "Dining experiences featuring fresh, locally-sourced ingredients",
+      "description_pt": "Experiências gastronômicas com ingredientes frescos e locais",
+      "icon": "farm_to_table.svg",
+      "parent": "culinary"
+    }
+  ]
+}

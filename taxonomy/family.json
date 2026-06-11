@@ -1,0 +1,44 @@
+{
+  "categories": [
+    {
+      "id": "family_resort",
+      "name_en": "Family Resort",
+      "name_pt": "Resort Familiar",
+      "name_es": "Resort Familiar",
+      "description_en": "All-inclusive resorts with activities for all ages",
+      "description_pt": "Resorts tudo incluído com atividades para todas as idades",
+      "icon": "family_resort.svg",
+      "parent": "family"
+    },
+    {
+      "id": "theme_park",
+      "name_en": "Theme Park",
+      "name_pt": "Parque Temático",
+      "name_es": "Parque Temático",
+      "description_en": "Entertainment parks with rides and attractions for children and families",
+      "description_pt": "Parques de diversão com atrações e brinquedos para crianças e famílias",
+      "icon": "theme_park.svg",
+      "parent": "family"
+    },
+    {
+      "id": "beach_resort",
+      "name_en": "Beach Resort",
+      "name_pt": "Resort de Praia",
+      "name_es": "Resort de Playa",
+      "description_en": "Seaside resorts with beaches and water activities",
+      "description_pt": "Resorts à beira-mar com praias e atividades aquáticas",
+      "icon": "beach_resort.svg",
+      "parent": "family"
+    },
+    {
+      "id": "kids_activities",
+      "name_en": "Kids Activities",
+      "name_pt": "Atividades para Crianças",
+      "name_es": "Actividades para Niños",
+      "description_en": "Dedicated programs and activities designed for children",
+      "description_pt": "Programas e atividades dedicadas projetadas para crianças",
+      "icon": "kids_activities.svg",
+      "parent": "family"
+    }
+  ]
+}

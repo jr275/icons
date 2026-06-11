@@ -1,0 +1,44 @@
+{
+  "categories": [
+    {
+      "id": "archaeological_tour",
+      "name_en": "Archaeological Tour",
+      "name_pt": "Tour Arqueológico",
+      "name_es": "Tour Arqueológico",
+      "description_en": "Guided exploration of archaeological sites and ancient ruins",
+      "description_pt": "Exploração guiada de sítios arqueológicos e ruínas antigas",
+      "icon": "archaeological_tour.svg",
+      "parent": "culture_history"
+    },
+    {
+      "id": "museum_visit",
+      "name_en": "Museum Visit",
+      "name_pt": "Visita ao Museu",
+      "name_es": "Visita a Museo",
+      "description_en": "Museum tours with art, history, and cultural exhibits",
+      "description_pt": "Tours de museu com arte, história e exposições culturais",
+      "icon": "museum_visit.svg",
+      "parent": "culture_history"
+    },
+    {
+      "id": "cultural_festival",
+      "name_en": "Cultural Festival",
+      "name_pt": "Festival Cultural",
+      "name_es": "Festival Cultural",
+      "description_en": "Local festivals celebrating music, dance, food, and traditions",
+      "description_pt": "Festivais locais celebrando música, dança, comida e tradições",
+      "icon": "cultural_festival.svg",
+      "parent": "culture_history"
+    },
+    {
+      "id": "historical_site",
+      "name_en": "Historical Site",
+      "name_pt": "Sítio Histórico",
+      "name_es": "Sitio Histórico",
+      "description_en": "Visits to monuments, castles, palaces, and historically significant locations",
+      "description_pt": "Visitas a monumentos, castelos, palácios e locais historicamente significativos",
+      "icon": "historical_site.svg",
+      "parent": "culture_history"
+    }
+  ]
+}

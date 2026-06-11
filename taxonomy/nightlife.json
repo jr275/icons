@@ -1,0 +1,44 @@
+{
+  "categories": [
+    {
+      "id": "nightclub",
+      "name_en": "Nightclub",
+      "name_pt": "Discoteca",
+      "name_es": "Discoteca",
+      "description_en": "Nightclubs with dancing, DJs, and live performances",
+      "description_pt": "Discotecas com dança, DJs e apresentações ao vivo",
+      "icon": "nightclub.svg",
+      "parent": "nightlife"
+    },
+    {
+      "id": "karaoke",
+      "name_en": "Karaoke",
+      "name_pt": "Karaokê",
+      "name_es": "Karaoke",
+      "description_en": "Karaoke venues for singing and entertainment",
+      "description_pt": "Locais de karaokê para canto e entretenimento",
+      "icon": "karaoke.svg",
+      "parent": "nightlife"
+    },
+    {
+      "id": "bar_lounge",
+      "name_en": "Bar & Lounge",
+      "name_pt": "Bar e Lounge",
+      "name_es": "Bar y Lounge",
+      "description_en": "Sophisticated bars and lounges with cocktails and live music",
+      "description_pt": "Bares sofisticados e lounges com coquetéis e música ao vivo",
+      "icon": "bar_lounge.svg",
+      "parent": "nightlife"
+    },
+    {
+      "id": "live_music",
+      "name_en": "Live Music",
+      "name_pt": "Música ao Vivo",
+      "name_es": "Música en Vivo",
+      "description_en": "Venues featuring live band performances and concerts",
+      "description_pt": "Locais com apresentações de bandas ao vivo e concertos",
+      "icon": "live_music.svg",
+      "parent": "nightlife"
+    }
+  ]
+}

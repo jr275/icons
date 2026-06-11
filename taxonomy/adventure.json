@@ -1,0 +1,44 @@
+{
+  "categories": [
+    {
+      "id": "hiking",
+      "name_en": "Hiking",
+      "name_pt": "Caminhada",
+      "name_es": "Senderismo",
+      "description_en": "Guided or self-guided hiking trails through natural landscapes",
+      "description_pt": "Trilhas de caminhada guiadas ou autoguiadas através de paisagens naturais",
+      "icon": "hiking.svg",
+      "parent": "adventure"
+    },
+    {
+      "id": "mountaineering",
+      "name_en": "Mountaineering",
+      "name_pt": "Alpinismo",
+      "name_es": "Montañismo",
+      "description_en": "Technical mountain climbing and summit expeditions",
+      "description_pt": "Escalada técnica de montanha e expedições de cume",
+      "icon": "mountaineering.svg",
+      "parent": "adventure"
+    },
+    {
+      "id": "water_sports",
+      "name_en": "Water Sports",
+      "name_pt": "Esportes Aquáticos",
+      "name_es": "Deportes Acuáticos",
+      "description_en": "Surfing, diving, kayaking, whitewater rafting, and other water activities",
+      "description_pt": "Surfe, mergulho, caiaque, rafting em águas bravas e outras atividades aquáticas",
+      "icon": "water_sports.svg",
+      "parent": "adventure"
+    },
+    {
+      "id": "extreme_sports",
+      "name_en": "Extreme Sports",
+      "name_pt": "Esportes Radicais",
+      "name_es": "Deportes Extremos",
+      "description_en": "Skydiving, paragliding, bungee jumping, rock climbing",
+      "description_pt": "Paraquedismo, parapente, bungee jumping, escalada em rocha",
+      "icon": "extreme_sports.svg",
+      "parent": "adventure"
+    }
+  ]
+}

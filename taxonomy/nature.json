@@ -1,0 +1,44 @@
+{
+  "categories": [
+    {
+      "id": "nature_walk",
+      "name_en": "Nature Walk",
+      "name_pt": "Caminhada na Natureza",
+      "name_es": "Paseo por la Naturaleza",
+      "description_en": "Leisurely walks through forests, gardens, and natural parks",
+      "description_pt": "Caminhadas tranquilas através de florestas, jardins e parques naturais",
+      "icon": "nature_walk.svg",
+      "parent": "nature"
+    },
+    {
+      "id": "wildlife_safari",
+      "name_en": "Wildlife Safari",
+      "name_pt": "Safári de Vida Selvagem",
+      "name_es": "Safari de Vida Silvestre",
+      "description_en": "Guided safari tours to observe animals in their natural habitat",
+      "description_pt": "Tours de safári guiados para observar animais em seu habitat natural",
+      "icon": "wildlife_safari.svg",
+      "parent": "nature"
+    },
+    {
+      "id": "bird_watching",
+      "name_en": "Bird Watching",
+      "name_pt": "Observação de Aves",
+      "name_es": "Observación de Aves",
+      "description_en": "Dedicated bird watching expeditions and ornithology tours",
+      "description_pt": "Expedições dedicadas de observação de aves e tours ornitológicos",
+      "icon": "bird_watching.svg",
+      "parent": "nature"
+    },
+    {
+      "id": "botanical_garden",
+      "name_en": "Botanical Garden",
+      "name_pt": "Jardim Botânico",
+      "name_es": "Jardín Botánico",
+      "description_en": "Exploration of botanical gardens and horticultural displays",
+      "description_pt": "Exploração de jardins botânicos e exposições hortícolas",
+      "icon": "botanical_garden.svg",
+      "parent": "nature"
+    }
+  ]
+}

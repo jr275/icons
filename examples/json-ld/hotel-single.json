@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Hotel",
+  "name": "Serenity Wellness Resort",
+  "description": "A luxury wellness retreat in the mountains",
+  "url": "https://example.com",
+  "otec": {
+    "experiences": [
+      {
+        "experience": "wellness_retreat",
+        "verified": true,
+        "verification_level": "verified",
+        "verified_by": "Aeriva Certification Board",
+        "metadata": {
+          "duration_minutes": 10080,
+          "max_participants": 50,
+          "difficulty_level": "easy",
+          "age_requirement": 18
+        }
+      },
+      {
+        "experience": "yoga_retreat",
+        "verified": false,
+        "verification_level": "declared"
+      }
+    ]
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "123 Mountain Road",
+    "addressLocality": "Boulder",
+    "addressRegion": "CO",
+    "postalCode": "80301",
+    "addressCountry": "US"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "categories": [
+    {
+      "id": "spa",
+      "name_en": "Spa",
+      "name_pt": "Spa",
+      "name_es": "Spa",
+      "description_en": "Professional spa treatments including massages, facials, and body treatments",
+      "description_pt": "Tratamentos profissionais de spa incluindo massagens, faciais e tratamentos corporais",
+      "icon": "spa.svg",
+      "parent": "wellness_relaxation"
+    },
+    {
+      "id": "wellness_retreat",
+      "name_en": "Wellness Retreat",
+      "name_pt": "Retiro de Bem-estar",
+      "name_es": "Retiro de Bienestar",
+      "description_en": "Multi-day wellness programs combining fitness, nutrition, and mindfulness",
+      "description_pt": "Programas de bem-estar de vários dias combinando fitness, nutrição e atenção plena",
+      "icon": "wellness_retreat.svg",
+      "parent": "wellness_relaxation"
+    },
+    {
+      "id": "yoga_retreat",
+      "name_en": "Yoga Retreat",
+      "name_pt": "Retiro de Ioga",
+      "name_es": "Retiro de Yoga",
+      "description_en": "Dedicated yoga and meditation programs in serene locations",
+      "description_pt": "Programas dedicados de ioga e meditação em locais serenos",
+      "icon": "yoga_retreat.svg",
+      "parent": "wellness_relaxation"
+    },
+    {
+      "id": "thermal_bath",
+      "name_en": "Thermal Bath",
+      "name_pt": "Banho Termal",
+      "name_es": "Baño Termal",
+      "description_en": "Natural hot springs and thermal water facilities for relaxation and healing",
+      "description_pt": "Fontes termais naturais e instalações de água termal para relaxamento e cura",
+      "icon": "thermal_bath.svg",
+      "parent": "wellness_relaxation"
+    }
+  ]
+}

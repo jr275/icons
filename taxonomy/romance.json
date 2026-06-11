@@ -1,0 +1,44 @@
+{
+  "categories": [
+    {
+      "id": "romantic_getaway",
+      "name_en": "Romantic Getaway",
+      "name_pt": "Fuga Romântica",
+      "name_es": "Escapada Romántica",
+      "description_en": "Intimate getaways designed for couples with romantic ambiance",
+      "description_pt": "Fugas íntimas projetadas para casais com ambiente romântico",
+      "icon": "romantic_getaway.svg",
+      "parent": "romance"
+    },
+    {
+      "id": "couples_spa",
+      "name_en": "Couples Spa",
+      "name_pt": "Spa para Casais",
+      "name_es": "Spa para Parejas",
+      "description_en": "Spa treatments designed for couples, including couples massages",
+      "description_pt": "Tratamentos de spa projetados para casais, incluindo massagens para casais",
+      "icon": "couples_spa.svg",
+      "parent": "romance"
+    },
+    {
+      "id": "sunset_experience",
+      "name_en": "Sunset Experience",
+      "name_pt": "Experiência ao Pôr do Sol",
+      "name_es": "Experiencia al Atardecer",
+      "description_en": "Romantic sunset viewings with special dining or activities",
+      "description_pt": "Visualizações românticas do pôr do sol com jantar ou atividades especiais",
+      "icon": "sunset_experience.svg",
+      "parent": "romance"
+    },
+    {
+      "id": "wine_tasting",
+      "name_en": "Wine Tasting",
+      "name_pt": "Degustação de Vinho",
+      "name_es": "Cata de Vinos",
+      "description_en": "Wine tasting experiences at vineyards and wine regions",
+      "description_pt": "Experiências de degustação de vinho em vinhedos e regiões vinícolas",
+      "icon": "wine_tasting.svg",
+      "parent": "romance"
+    }
+  ]
+}

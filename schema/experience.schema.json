@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.aeriva.io/otec/schema/experience.schema.json",
+  "title": "OTEC Experience Classification",
+  "description": "JSON Schema for validating travel experience classifications using OTEC standard",
+  "type": "object",
+  "required": ["experience"],
+  "properties": {
+    "experience": {
+      "type": "string",
+      "description": "The OTEC experience category identifier",
+      "enum": [
+        "spa", "wellness_retreat", "yoga_retreat", "thermal_bath",
+        "hiking", "mountaineering", "water_sports", "extreme_sports",
+        "archaeological_tour", "museum_visit", "cultural_festival", "historical_site",
+        "nature_walk", "wildlife_safari", "bird_watching", "botanical_garden",
+        "romantic_getaway", "couples_spa", "sunset_experience", "wine_tasting",
+        "food_tour", "cooking_class", "farm_to_table",
+        "family_resort", "theme_park", "beach_resort", "kids_activities",
+        "nightclub", "karaoke", "bar_lounge", "live_music"
+      ]
+    },
+    "verified": {
+      "type": "boolean",
+      "description": "Whether the experience has been verified by an authoritative source",
+      "default": false
+    },
+    "verification_level": {
+      "type": "string",
+      "description": "The level of verification",
+      "enum": ["declared", "verified", "certified"],
+      "default": "declared"
+    },
+    "verified_by": {
+      "type": ["string", "null"],
+      "description": "The organization or authority that verified this experience"
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Additional metadata about the experience",
+      "properties": {
+        "duration_minutes": { "type": "integer", "minimum": 0 },
+        "max_participants": { "type": "integer", "minimum": 1 },
+        "difficulty_level": { "enum": ["easy", "moderate", "hard"] },
+        "age_requirement": { "type": "integer", "minimum": 0 }
+      }
+    }
+  }
+}
